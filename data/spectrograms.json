@@ -1,0 +1,105 @@
+{
+ "clips": {
+  "L1_me": {
+   "file": "spectrograms/L1_me.png",
+   "duration_s": 5.672
+  },
+  "L2_me": {
+   "file": "spectrograms/L2_me.png",
+   "duration_s": 7.424
+  },
+  "L3_me": {
+   "file": "spectrograms/L3_me.png",
+   "duration_s": 6.256
+  },
+  "best_L1_A_s50_sim75": {
+   "file": "spectrograms/best_L1_A_s50_sim75.png",
+   "duration_s": 5.878
+  },
+  "best_L2_A_s0_sim100": {
+   "file": "spectrograms/best_L2_A_s0_sim100.png",
+   "duration_s": 6.844
+  },
+  "best_L2_A_s100_sim0": {
+   "file": "spectrograms/best_L2_A_s100_sim0.png",
+   "duration_s": 6.922
+  },
+  "best_L2_A_s100_sim100": {
+   "file": "spectrograms/best_L2_A_s100_sim100.png",
+   "duration_s": 6.922
+  },
+  "best_L2_A_s50_sim50": {
+   "file": "spectrograms/best_L2_A_s50_sim50.png",
+   "duration_s": 6.922
+  },
+  "best_L3_A_s51_sim50": {
+   "file": "spectrograms/best_L3_A_s51_sim50.png",
+   "duration_s": 4.519
+  },
+  "best_cs100_L1_A_s50_sim75": {
+   "file": "spectrograms/best_cs100_L1_A_s50_sim75.png",
+   "duration_s": 5.068
+  },
+  "best_cs100_L2_A_s0_sim100": {
+   "file": "spectrograms/best_cs100_L2_A_s0_sim100.png",
+   "duration_s": 6.269
+  },
+  "best_cs100_L2_A_s100_sim0": {
+   "file": "spectrograms/best_cs100_L2_A_s100_sim0.png",
+   "duration_s": 6.426
+  },
+  "best_cs100_L2_A_s100_sim100": {
+   "file": "spectrograms/best_cs100_L2_A_s100_sim100.png",
+   "duration_s": 6.426
+  },
+  "best_cs100_L2_A_s51_sim50": {
+   "file": "spectrograms/best_cs100_L2_A_s51_sim50.png",
+   "duration_s": 6.348
+  },
+  "best_cs100_L3_A_s51_sim50": {
+   "file": "spectrograms/best_cs100_L3_A_s51_sim50.png",
+   "duration_s": 4.754
+  },
+  "better_L1_A_s50_sim75": {
+   "file": "spectrograms/better_L1_A_s50_sim75.png",
+   "duration_s": 5.721
+  },
+  "better_L2_A_s50_sim50": {
+   "file": "spectrograms/better_L2_A_s50_sim50.png",
+   "duration_s": 6.766
+  },
+  "better_L3_A_s51_sim50": {
+   "file": "spectrograms/better_L3_A_s51_sim50.png",
+   "duration_s": 4.127
+  },
+  "good_L1_clone": {
+   "file": "spectrograms/good_L1_clone.png",
+   "duration_s": 5.881
+  },
+  "good_L2_S3A_s50_sim50": {
+   "file": "spectrograms/good_L2_S3A_s50_sim50.png",
+   "duration_s": 6.844
+  },
+  "good_L3_clone2": {
+   "file": "spectrograms/good_L3_clone2.png",
+   "duration_s": 4.296
+  }
+ },
+ "rule": {
+  "f_max_hz": 12000,
+  "frequency_axis": "linear",
+  "width_px": 1440,
+  "height_px": 360,
+  "window_s": 0.02,
+  "n_fft": 4096,
+  "db_floor": -95.0,
+  "db_top": -15.0,
+  "db_reference": "full scale",
+  "colormap": "magma",
+  "band_lines_hz": [
+   3000,
+   4000
+  ],
+  "source": "the player copy in audio/"
+ }
+}

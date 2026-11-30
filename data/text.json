@@ -1,0 +1,422 @@
+{
+ "_about": "Page wording: the paper's own headings, tables and figure captions (The Beauty Filter for the Voice, Nov 29 PDF). A {name} in a string is a number the page reads from data/ (summary.json, sibilants.json, figure4.json, paper.json, players.json or spectrograms.json); its definition is under values. Numbers written into these strings are settings (0%, 100%, 50/50), line numbers, frequency bands, training amounts and figure numbers, never results.",
+ "title": "The Beauty Filter for the Voice",
+ "subtitle": "A Professional Sound Designer's Evaluation of a Voice Clone",
+ "eyebrow": "Listening companion to the paper",
+ "byline": "James Singleton · November 2026",
+ "links": [
+  {
+   "label": "Read the full research paper (PDF)",
+   "href": "paper/the-beauty-filter-for-the-voice.pdf",
+   "primary": true
+  }
+ ],
+ "labels": {
+  "me": "My read",
+  "good": "Good",
+  "better": "Better",
+  "best": "Best",
+  "cs0": "Best at 0%",
+  "cs100": "Best at 100%",
+  "cs50": "one take at 50%",
+  "at0": "at 0%"
+ },
+ "legend": {
+  "me": "My read",
+  "good": "Good (10 min)",
+  "better": "Better (1 hr)",
+  "best": "Best (2 hr)",
+  "cs100": "Best, Clone strength 100%"
+ },
+ "lines": {
+  "L1": "Up next, something new from Sigur Rós, then a throwback from Beyoncé and Hozier.",
+  "L2": "Get 3 months free, then $11.99 a month. Terms at spotify.com/premium.",
+  "L3": "So... what are you in the mood for tonight? Something slow?"
+ },
+ "listen_setting": {
+  "L2": "50/50"
+ },
+ "sections": {
+  "summary": "Summary",
+  "method": "Method",
+  "results": "Results"
+ },
+ "summary": {
+  "sentences": [
+   "Every model pushed my upper formants {up_min} to {up_max} dB louder than my own voice puts them, measured in the 3 to 4 kHz band where my fourth formant sits.",
+   "The one control that brought my identity back was Clone strength, whose own hint reads \"Most voices sound best at 0%.\""
+  ],
+  "line": "L2",
+  "setting": "50/50",
+  "stats": [
+   {
+    "label": "Upper formant level (3 to 4 kHz), mean of the {n_pairs_word} absolute offsets from my read",
+    "at0": "{cs_up0} dB",
+    "at100": "{cs_up100} dB"
+   },
+   {
+    "label": "Median pitch of the clone",
+    "at0": "{hz0_lo} to {hz0_hi} Hz",
+    "at100": "{hz100_lo} to {hz100_hi} Hz"
+   }
+  ]
+ },
+ "figure1": {
+  "title": "Ear first, measurement second, then back to the ear",
+  "ear": "The ear: how it feels",
+  "measure": "The measurement: what it shows",
+  "steps": [
+   {
+    "n": "1",
+    "name": "Listen",
+    "note": "trusted room, trusted monitors",
+    "side": "ear"
+   },
+   {
+    "n": "2",
+    "name": "Name it in plain words",
+    "note": "\"thinner,\" \"processed,\" \"pitched up\"",
+    "side": "ear",
+    "key": true
+   },
+   {
+    "n": "3",
+    "name": "Turn it into a hypothesis",
+    "note": "\"thinner\" means missing low end",
+    "side": "measure"
+   },
+   {
+    "n": "4",
+    "name": "Measure",
+    "note": "the clone minus my own read",
+    "side": "measure"
+   },
+   {
+    "n": "5",
+    "name": "Back to the ear",
+    "note": "does the number match what I heard?",
+    "side": "ear"
+   }
+  ],
+  "caption": "**Figure 1.** Both sides of the hill. The ear names the problem in plain words before any measurement, the measurement tests it against my own read, and the result goes back to the ear."
+ },
+ "table2": {
+  "caption": "**Table 2.** The three test lines, entered exactly as shown. Eleven v4 reads square brackets as audio tags, so the tag is part of the input.",
+  "head": [
+   "Line",
+   "Text as entered, with its audio tag",
+   "What it tests"
+  ],
+  "rows": {
+   "L1": {
+    "tag": "[DJ intro with hard names]",
+    "tests": "Names with unusual sounds and confident, energetic delivery"
+   },
+   "L2": {
+    "tag": "[Ad read with numbers]",
+    "tests": "Numbers, a URL and a fast read, with a warm, bright personality"
+   },
+   "L3": {
+    "tag": "[A question and pacing]",
+    "tests": "A question and long pauses. The closest of the three to how I talk in conversation, testing inflection"
+   }
+  }
+ },
+ "table1": {
+  "caption": "**Table 1.** From the ear to the measurement. Results are for the default Clone strength of 0% unless the row says otherwise.",
+  "head": [
+   "What I heard first, in plain words",
+   "What it suggested acoustically",
+   "What I measured",
+   "What the measurement found"
+  ],
+  "rows": [
+   [
+    "\"Pitched up\"",
+    "The clone's fundamental frequency, the lowest frequency in the voice and the one we hear as pitch, sits higher than mine on the same line",
+    "Median pitch against my read",
+    "Higher on lines 2 and 3 by about {pitch_l23_lo} to {pitch_l23_hi} semitones, within about {pitch_l1_abs} on line 1."
+   ],
+   [
+    "\"Thinner\"",
+    "Less energy at the bottom of the voice",
+    "Average spectrum of a whole line",
+    "About {lt125} dB light at 125 Hz on line 2, in every model"
+   ],
+   [
+    "\"Processed,\" \"EQ'd,\" and crackle on a few words",
+    "A boost in the upper midrange, like an EQ adding presence",
+    "Upper formant level: the 3 to 4 kHz band against the voice's own 0.3 to 1 kHz band",
+    "{up_min} to {up_max} dB above my read in every take of every model"
+   ],
+   [
+    "\"Denatured from my character\"",
+    "The resonances that make the voice mine carry more energy than my own vocal tract gives them",
+    "Formant positions, F1 to F4, to check whether the resonances sit where mine do",
+    "They do: every formant within about {formant_hz} Hz of mine. The difference is energy, measured in the row above, not placement"
+   ],
+   [
+    "Harsh, artificial S's, unlike the ones I'd normally de-ess",
+    "S's that don't fade toward the top the way air through a mouth does, with a steady tone inside them",
+    "Drop from the 6 to 8 kHz band to the 12 to 14 kHz band, and the spectrogram of each S",
+    "Line 3: mine fall {me_roll} dB, every model's only {m_roll_lo} to {m_roll_hi} dB. Every model's \"So\" carries a thin, steady line, like a harmonic, near {tone_khz} kHz, {tone_db_lo} to {tone_db_hi} dB above the hiss around it. Mine has no line"
+   ],
+   [
+    "At Clone strength 100%: \"sounds best by far,\" \"looser on phrasing,\" \"trade pronunciation accuracy for tonal accuracy\"",
+    "The tone comes back to mine, and the delivery settles toward how I talk day to day, with less of the extra range the default adds",
+    "The same measures on {n_pairs_word} 0% and 100% pairs",
+    "The upper formants come back: their excess falls from {cs_up0} to {cs_up100} dB, closer on {cs_up_closer} of {cs_n} pairs. Pitch settles into my everyday register. Phrasing loosens: line 1 runs {cs_fast_l1}% fast"
+   ]
+  ]
+ },
+ "figure2": {
+  "a_title": "(a) Median pitch",
+  "a_axis": "Clone minus my read (semitones)",
+  "a_zero": "My read (0 semitones)",
+  "a_unit": "st",
+  "b_title": "(b) Upper formant level (3 to 4 kHz)",
+  "b_axis": "Clone minus my read (dB)",
+  "b_zero": "My read (0 dB)",
+  "b_unit": "dB",
+  "listen": "Listen: each line at Clone strength 0%",
+  "caption": "**Figure 2.** More training audio didn't move pitch or upper formant level. Clone minus my read for Good (about 10 minutes of training audio), Better (about 1 hour) and Best (about 2 hours), all at the default Clone strength of 0%. (a) Median pitch in semitones. (b) Upper formant level in dB. Line 2 points are the mean of {n_l2_word} settings, with bars for their range. Lines 1 and 3 are one take each."
+ },
+ "figure3": {
+  "a_title": "(a) Line 2 long term spectrum, third octave bands",
+  "a_axis": "Band level (dB, relative)",
+  "b_title": "(b) Difference from my read",
+  "b_axis": "Clone minus my read (dB)",
+  "b_zero": "My read (0 dB)",
+  "x_axis": "Frequency (Hz)",
+  "cs100_legend": "Best, Clone strength 100% (mean of {n_cs100_l2} takes)",
+  "listen": "Listen: line 2",
+  "caption": "**Figure 3.** The three models share one spectrum that differs from my read. (a) The average spectrum of line 2 in third octave bands, each model the mean of {n_l2_word} takes. (b) Clone minus my read, band by band. Each curve is drawn relative to its own total level, so the panels compare the shape of each spectrum, not its loudness. The line at 0 dB is my read, so points above it mark bands where the clone carries more of its energy than my read does. The dashed curve in both panels is Best at Clone strength 100%. This spectrum averages everything spoken, consonants included, so it can disagree with the voiced frame upper formant measure in Figures 2 and 5."
+ },
+ "figure4": {
+  "labels": {
+   "me": "My read",
+   "good": "Good, 0%",
+   "better": "Better, 0%",
+   "best": "Best, 0%",
+   "cs100": "Best, 100%"
+  },
+  "axis": "Frequency (kHz)",
+  "scale": "dBFS",
+  "listen": "Listen: the S of \"So\" on line 3",
+  "caption": "**Figure 4.** The clone's S's carry a steady tone mine don't. Spectrograms of the S of \"So\" on line 3 and the start of the vowel after it, for my read, each model at 0% and Best at Clone strength 100%, drawn straight from the files with no change in level. All five panels share one fixed color scale in dBFS, run from 0 Hz up to the 16 kHz MP3 ceiling and cover the same length of time. The Better and Best files came out of ElevenLabs {quieter_lo} to {quieter_hi} dB quieter than my read, so their panels look slightly darker overall."
+ },
+ "figure5": {
+  "a_title": "(a) Upper formant level (3 to 4 kHz)",
+  "a_axis": "Clone minus my read (dB)",
+  "a_zero": "My read (0 dB)",
+  "a_note": [
+   "Mean absolute offset {cs_up0} dB at 0%, {cs_up100} dB at 100%.",
+   "{cs_up_closer} of {cs_n} closer, Wilcoxon p = {cs_up_p}"
+  ],
+  "b_title": "(b) Median pitch",
+  "b_axis": "Median pitch (Hz)",
+  "band": [
+   "Median pitch of my training",
+   "recordings ({train_lo} to {train_hi} Hz)"
+  ],
+  "my_read": "my read, line",
+  "x_axis": "Clone strength",
+  "listen": "Listen: the {n_pairs_word} pairs, my read and Best at 0% and 100% on the same line and setting",
+  "caption": "**Figure 5.** Clone strength 100% brings back the upper formants and drops the voice into the register of my training recordings. {n_pairs_Word} Best takes at 0% (blue) paired with the same line and setting at 100% (orange). (a) Upper formant level (3 to 4 kHz), clone minus my read. (b) Median pitch. The gray band marks the range of median pitch in my training recordings. The open diamond is a single take at 50%."
+ },
+ "ui": {
+  "play_hint": "Click a take to play it from the start. Click it again to stop.",
+  "cue_hint": "Click a take to play it from its cue. Click it again to stop.",
+  "spectrogram": "spectrogram",
+  "axis": "0 to {spec_khz} kHz · time",
+  "no_audio": "This clip didn't load.",
+  "pending": "coming",
+  "contents": "Contents"
+ },
+ "values": {
+  "n_pairs_word": {
+   "path": "clone_strength_paired.abs_offsets.upper_db.n",
+   "fmt": "word"
+  },
+  "cs_n": {
+   "path": "clone_strength_paired.abs_offsets.upper_db.n",
+   "fmt": "int"
+  },
+  "cs_up0": {
+   "path": "clone_strength_paired.abs_offsets.upper_db.cs0_mean",
+   "fmt": "1"
+  },
+  "cs_up100": {
+   "path": "clone_strength_paired.abs_offsets.upper_db.cs100_mean",
+   "fmt": "1"
+  },
+  "cs_up_closer": {
+   "path": "clone_strength_paired.abs_offsets.upper_db.closer_at_100",
+   "fmt": "int"
+  },
+  "cs_up_p": {
+   "path": "clone_strength_paired.abs_offsets.upper_db.wilcoxon_p",
+   "fmt": "2"
+  },
+  "hz0_lo": {
+   "path": "clone_strength_paired.pairs.*.cs0_dev.f0_median_hz",
+   "agg": "min",
+   "fmt": "int"
+  },
+  "hz0_hi": {
+   "path": "clone_strength_paired.pairs.*.cs0_dev.f0_median_hz",
+   "agg": "max",
+   "fmt": "int"
+  },
+  "hz100_lo": {
+   "path": "clone_strength_paired.pairs.*.cs100_dev.f0_median_hz",
+   "agg": "min",
+   "fmt": "int"
+  },
+  "hz100_hi": {
+   "path": "clone_strength_paired.pairs.*.cs100_dev.f0_median_hz",
+   "agg": "max",
+   "fmt": "int"
+  },
+  "up_min": {
+   "path": "takes.main:*.upper_db",
+   "agg": "min",
+   "fmt": "1"
+  },
+  "up_max": {
+   "path": "takes.main:*.upper_db",
+   "agg": "max",
+   "fmt": "1"
+  },
+  "lt125": {
+   "ltas_hz": 125,
+   "abs": true,
+   "agg": "mean",
+   "fmt": "int"
+  },
+  "me_roll": {
+   "src": "sibilants",
+   "path": "L3_me.rolloff_6_8_to_12_14_db",
+   "fmt": "1"
+  },
+  "m_roll_lo": {
+   "src": "sibilants",
+   "path": "main:L3.rolloff_6_8_to_12_14_db",
+   "agg": "min",
+   "fmt": "int"
+  },
+  "m_roll_hi": {
+   "src": "sibilants",
+   "path": "main:L3.rolloff_6_8_to_12_14_db",
+   "agg": "max",
+   "fmt": "int"
+  },
+  "n_l2_word": {
+   "path": "by_line.L2.best.n",
+   "fmt": "word"
+  },
+  "spec_khz": {
+   "src": "spectrograms",
+   "path": "rule.f_max_hz",
+   "scale": 0.001,
+   "fmt": "int"
+  },
+  "n_pairs_Word": {
+   "path": "clone_strength_paired.abs_offsets.upper_db.n",
+   "fmt": "Word"
+  },
+  "pitch_l23_lo": {
+   "paths": [
+    "by_line.L2.*.pitch_st",
+    "by_line.L3.*.pitch_st"
+   ],
+   "agg": "min",
+   "fmt": "int"
+  },
+  "pitch_l23_hi": {
+   "paths": [
+    "by_line.L2.*.pitch_st",
+    "by_line.L3.*.pitch_st"
+   ],
+   "agg": "max",
+   "fmt": "int"
+  },
+  "pitch_l1_abs": {
+   "path": "by_line.L1.*.pitch_st",
+   "agg": "maxabs",
+   "fmt": "int"
+  },
+  "formant_hz": {
+   "formant_hz": "main:*",
+   "fmt": "round10"
+  },
+  "tone_khz": {
+   "src": "figure4",
+   "path": "panels.main:L3.tone_hz",
+   "agg": "mean",
+   "scale": 0.001,
+   "fmt": "1"
+  },
+  "tone_db_lo": {
+   "src": "figure4",
+   "path": "panels.main:L3.tone_over_hiss_db",
+   "agg": "min",
+   "fmt": "int"
+  },
+  "tone_db_hi": {
+   "src": "figure4",
+   "path": "panels.main:L3.tone_over_hiss_db",
+   "agg": "max",
+   "fmt": "int"
+  },
+  "quieter_lo": {
+   "src": "figure4",
+   "paths": [
+    "panels.model=better.file_lufs",
+    "panels.model=best.file_lufs",
+    "panels.model=best_cs100.file_lufs"
+   ],
+   "below": {
+    "src": "figure4",
+    "path": "panels.take=L3_me.file_lufs"
+   },
+   "agg": "min",
+   "fmt": "1"
+  },
+  "quieter_hi": {
+   "src": "figure4",
+   "paths": [
+    "panels.model=better.file_lufs",
+    "panels.model=best.file_lufs",
+    "panels.model=best_cs100.file_lufs"
+   ],
+   "below": {
+    "src": "figure4",
+    "path": "panels.take=L3_me.file_lufs"
+   },
+   "agg": "max",
+   "fmt": "1"
+  },
+  "cs_fast_l1": {
+   "path": "clone_strength_paired.pairs.line=L1.cs100_dev.dur_pct",
+   "abs": true,
+   "fmt": "int"
+  },
+  "train_lo": {
+   "src": "paper",
+   "path": "training_pitch_hz.0",
+   "fmt": "int"
+  },
+  "train_hi": {
+   "src": "paper",
+   "path": "training_pitch_hz.1",
+   "fmt": "int"
+  },
+  "n_cs100_l2": {
+   "src": "voice_quality",
+   "path": "prefix:best_cs100_L2",
+   "agg": "count",
+   "fmt": "int"
+  }
+ }
+}

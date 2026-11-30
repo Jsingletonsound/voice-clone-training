@@ -1,0 +1,7 @@
+{
+ "_about": "Numbers the paper uses that aren't in the study's results files. training_pitch_hz: the range of median pitch in James's training recordings, as the paper's Figure 5 draws it (the study's code/make_figures.py, ax.axhspan(106, 123)).",
+ "training_pitch_hz": [
+  106,
+  123
+ ]
+}

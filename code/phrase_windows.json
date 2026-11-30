@@ -1,0 +1,33 @@
+{
+ "_note": "Line 3 phrase 'what are you in the mood for', seconds on each file. My read and the two October takes use the October windows. The better takes were set on the spectrogram the same way: from the W of 'what' to the T burst of 'tonight'. Confirm by ear. The Clone strength 100% take holds 'So' for about 1.5 s and runs into 'what' with no pause, so its window starts where the vowel changes (1.9 s).",
+ "L3 what are you in the mood for": {
+  "L3_me": [
+   2.0,
+   3.2
+  ],
+  "good_L3_clone1": [
+   1.25,
+   2.05
+  ],
+  "good_L3_clone2": [
+   1.24,
+   2.08
+  ],
+  "better_L3_A_s51_sim50": [
+   1.25,
+   1.96
+  ],
+  "better_L3_B_s51_sim50": [
+   1.25,
+   1.95
+  ],
+  "best_L3_A_s51_sim50": [
+   1.28,
+   2.1
+  ],
+  "best_cs100_L3_A_s51_sim50": [
+   1.9,
+   2.65
+  ]
+ }
+}

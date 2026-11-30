@@ -1,0 +1,11 @@
+# Pinned so the numbers reproduce exactly (Python 3.9). ffmpeg must be on PATH.
+imageio-ffmpeg==0.6.0
+librosa==0.11.0
+llvmlite==0.43.0
+numba==0.60.0
+numpy==2.0.2
+praat-parselmouth==0.4.7
+pyloudnorm==0.2.0
+scipy==1.13.1
+soundfile==0.13.1
+soxr==1.1.0

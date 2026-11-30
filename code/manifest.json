@@ -1,0 +1,410 @@
+[
+ {
+  "name": "L1_me",
+  "line": "L1",
+  "model": "me",
+  "path": "../audio/me/L1_me.mp3"
+ },
+ {
+  "name": "L2_me",
+  "line": "L2",
+  "model": "me",
+  "path": "../audio/me/L2_me.mp3"
+ },
+ {
+  "name": "L3_me",
+  "line": "L3",
+  "model": "me",
+  "path": "../audio/me/L3_me.mp3"
+ },
+ {
+  "name": "good_L1_clone",
+  "october_name": "L1_clone",
+  "line": "L1",
+  "model": "good",
+  "gen": "keeper",
+  "path": "../audio/good_october/L1_clone.mp3"
+ },
+ {
+  "name": "good_L2_clone",
+  "october_name": "L2_clone",
+  "line": "L2",
+  "model": "good",
+  "gen": "keeper",
+  "path": "../audio/good_october/L2_clone.mp3"
+ },
+ {
+  "name": "good_L3_clone1",
+  "october_name": "L3_clone1",
+  "line": "L3",
+  "model": "good",
+  "gen": "keeper",
+  "path": "../audio/good_october/L3_clone1.mp3"
+ },
+ {
+  "name": "good_L3_clone2",
+  "october_name": "L3_clone2",
+  "line": "L3",
+  "model": "good",
+  "gen": "keeper",
+  "path": "../audio/good_october/L3_clone2.mp3"
+ },
+ {
+  "name": "good_L2_S1A_s0_sim100",
+  "line": "L2",
+  "model": "good",
+  "gen": "A",
+  "stability": 0,
+  "similarity": 100,
+  "path": "../audio/good_nov6/S1A_s0_sim100.mp3"
+ },
+ {
+  "name": "good_L2_S1B_s0_sim100",
+  "line": "L2",
+  "model": "good",
+  "gen": "B",
+  "stability": 0,
+  "similarity": 100,
+  "path": "../audio/good_nov6/S1B_s0_sim100.mp3"
+ },
+ {
+  "name": "good_L2_S2A_s100_sim0",
+  "line": "L2",
+  "model": "good",
+  "gen": "A",
+  "stability": 100,
+  "similarity": 0,
+  "path": "../audio/good_nov6/S2A_s100_sim0.mp3"
+ },
+ {
+  "name": "good_L2_S2B_s100_sim0",
+  "line": "L2",
+  "model": "good",
+  "gen": "B",
+  "stability": 100,
+  "similarity": 0,
+  "path": "../audio/good_nov6/S2B_s100_sim0.mp3"
+ },
+ {
+  "name": "good_L2_S3A_s50_sim50",
+  "line": "L2",
+  "model": "good",
+  "gen": "A",
+  "stability": 50,
+  "similarity": 50,
+  "path": "../audio/good_nov6/S3A_s50_sim50.mp3"
+ },
+ {
+  "name": "good_L2_S3B_s50_sim50",
+  "line": "L2",
+  "model": "good",
+  "gen": "B",
+  "stability": 50,
+  "similarity": 50,
+  "path": "../audio/good_nov6/S3B_s50_sim50.mp3"
+ },
+ {
+  "name": "good_L2_S4A_s70_sim30",
+  "line": "L2",
+  "model": "good",
+  "gen": "A",
+  "stability": 70,
+  "similarity": 30,
+  "path": "../audio/good_nov6/S4A_s70_sim30.mp3"
+ },
+ {
+  "name": "good_L2_S4B_s70_sim30",
+  "line": "L2",
+  "model": "good",
+  "gen": "B",
+  "stability": 70,
+  "similarity": 30,
+  "path": "../audio/good_nov6/S4B_s70_sim30.mp3"
+ },
+ {
+  "name": "good_L2_S5A_s30_sim70",
+  "line": "L2",
+  "model": "good",
+  "gen": "A",
+  "stability": 30,
+  "similarity": 70,
+  "path": "../audio/good_nov6/S5A_s30_sim70.mp3"
+ },
+ {
+  "name": "good_L2_S5B_s30_sim70",
+  "line": "L2",
+  "model": "good",
+  "gen": "B",
+  "stability": 30,
+  "similarity": 70,
+  "path": "../audio/good_nov6/S5B_s30_sim70.mp3"
+ },
+ {
+  "name": "good_L2_S6A_s100_sim100",
+  "line": "L2",
+  "model": "good",
+  "gen": "A",
+  "stability": 100,
+  "similarity": 100,
+  "path": "../audio/good_nov6/S6A_s100_sim100.mp3"
+ },
+ {
+  "name": "good_L2_S6B_s100_sim100",
+  "line": "L2",
+  "model": "good",
+  "gen": "B",
+  "stability": 100,
+  "similarity": 100,
+  "path": "../audio/good_nov6/S6B_s100_sim100.mp3"
+ },
+ {
+  "name": "good_L2_S7A_s0_sim0",
+  "line": "L2",
+  "model": "good",
+  "gen": "A",
+  "stability": 0,
+  "similarity": 0,
+  "path": "../audio/good_nov6/S7A_s0_sim0.mp3"
+ },
+ {
+  "name": "good_L2_S7B_s0_sim0",
+  "line": "L2",
+  "model": "good",
+  "gen": "B",
+  "stability": 0,
+  "similarity": 0,
+  "path": "../audio/good_nov6/S7B_s0_sim0.mp3"
+ },
+ {
+  "name": "better_L1_A_s50_sim75",
+  "line": "L1",
+  "model": "better",
+  "gen": "A",
+  "stability": 50,
+  "similarity": 75,
+  "path": "../audio/better/L1_A_s50_sim75.mp3"
+ },
+ {
+  "name": "better_L1_B_s50_sim75",
+  "line": "L1",
+  "model": "better",
+  "gen": "B",
+  "stability": 50,
+  "similarity": 75,
+  "path": "../audio/better/L1_B_s50_sim75.mp3"
+ },
+ {
+  "name": "better_L2_A_s0_sim100",
+  "line": "L2",
+  "model": "better",
+  "gen": "A",
+  "stability": 0,
+  "similarity": 100,
+  "path": "../audio/better/L2_A_s0_sim100.mp3"
+ },
+ {
+  "name": "better_L2_A_s100_sim0",
+  "line": "L2",
+  "model": "better",
+  "gen": "A",
+  "stability": 100,
+  "similarity": 0,
+  "path": "../audio/better/L2_A_s100_sim0.mp3"
+ },
+ {
+  "name": "better_L2_A_s100_sim100",
+  "line": "L2",
+  "model": "better",
+  "gen": "A",
+  "stability": 100,
+  "similarity": 100,
+  "path": "../audio/better/L2_A_s100_sim100.mp3"
+ },
+ {
+  "name": "better_L2_A_s50_sim50",
+  "line": "L2",
+  "model": "better",
+  "gen": "A",
+  "stability": 50,
+  "similarity": 50,
+  "path": "../audio/better/L2_A_s50_sim50.mp3"
+ },
+ {
+  "name": "better_L2_B_s0_sim100",
+  "line": "L2",
+  "model": "better",
+  "gen": "B",
+  "stability": 0,
+  "similarity": 100,
+  "path": "../audio/better/L2_B_s0_sim100.mp3"
+ },
+ {
+  "name": "better_L2_B_s100_sim0",
+  "line": "L2",
+  "model": "better",
+  "gen": "B",
+  "stability": 100,
+  "similarity": 0,
+  "path": "../audio/better/L2_B_s100_sim0.mp3"
+ },
+ {
+  "name": "better_L2_B_s100_sim100",
+  "line": "L2",
+  "model": "better",
+  "gen": "B",
+  "stability": 100,
+  "similarity": 100,
+  "path": "../audio/better/L2_B_s100_sim100.mp3"
+ },
+ {
+  "name": "better_L2_B_s50_sim50",
+  "line": "L2",
+  "model": "better",
+  "gen": "B",
+  "stability": 50,
+  "similarity": 50,
+  "path": "../audio/better/L2_B_s50_sim50.mp3"
+ },
+ {
+  "name": "better_L3_A_s51_sim50",
+  "line": "L3",
+  "model": "better",
+  "gen": "A",
+  "stability": 51,
+  "similarity": 50,
+  "path": "../audio/better/L3_A_s51_sim50.mp3"
+ },
+ {
+  "name": "better_L3_B_s51_sim50",
+  "line": "L3",
+  "model": "better",
+  "gen": "B",
+  "stability": 51,
+  "similarity": 50,
+  "path": "../audio/better/L3_B_s51_sim50.mp3"
+ },
+ {
+  "name": "best_L1_A_s50_sim75",
+  "line": "L1",
+  "model": "best",
+  "gen": "A",
+  "stability": 50,
+  "similarity": 75,
+  "path": "../audio/best/L1_A_s50_sim75.mp3"
+ },
+ {
+  "name": "best_L2_A_s0_sim100",
+  "line": "L2",
+  "model": "best",
+  "gen": "A",
+  "stability": 0,
+  "similarity": 100,
+  "path": "../audio/best/L2_A_s0_sim100.mp3"
+ },
+ {
+  "name": "best_L2_A_s100_sim0",
+  "line": "L2",
+  "model": "best",
+  "gen": "A",
+  "stability": 100,
+  "similarity": 0,
+  "path": "../audio/best/L2_A_s100_sim0.mp3"
+ },
+ {
+  "name": "best_L2_A_s100_sim100",
+  "line": "L2",
+  "model": "best",
+  "gen": "A",
+  "stability": 100,
+  "similarity": 100,
+  "path": "../audio/best/L2_A_s100_sim100.mp3"
+ },
+ {
+  "name": "best_L2_A_s50_sim50",
+  "line": "L2",
+  "model": "best",
+  "gen": "A",
+  "stability": 50,
+  "similarity": 50,
+  "path": "../audio/best/L2_A_s50_sim50.mp3"
+ },
+ {
+  "name": "best_L3_A_s51_sim50",
+  "line": "L3",
+  "model": "best",
+  "gen": "A",
+  "stability": 51,
+  "similarity": 50,
+  "path": "../audio/best/L3_A_s51_sim50.mp3"
+ },
+ {
+  "name": "best_cs50_L2_A_s51_sim50",
+  "line": "L2",
+  "model": "best_cs50",
+  "gen": "A",
+  "stability": 51,
+  "similarity": 50,
+  "clone_strength": 50,
+  "path": "../audio/clone_strength/L2_A_s51_sim50_cs50.mp3"
+ },
+ {
+  "name": "best_cs100_L2_A_s51_sim50",
+  "line": "L2",
+  "model": "best_cs100",
+  "gen": "A",
+  "stability": 51,
+  "similarity": 50,
+  "clone_strength": 100,
+  "path": "../audio/clone_strength/L2_A_s51_sim50_cs100.mp3"
+ },
+ {
+  "name": "best_cs100_L1_A_s50_sim75",
+  "line": "L1",
+  "model": "best_cs100",
+  "gen": "A",
+  "stability": 50,
+  "similarity": 75,
+  "clone_strength": 100,
+  "path": "../audio/clone_strength/L1_A_s50_sim75_cs100.mp3"
+ },
+ {
+  "name": "best_cs100_L2_A_s0_sim100",
+  "line": "L2",
+  "model": "best_cs100",
+  "gen": "A",
+  "stability": 0,
+  "similarity": 100,
+  "clone_strength": 100,
+  "path": "../audio/clone_strength/L2_A_s0_sim100_cs100.mp3"
+ },
+ {
+  "name": "best_cs100_L2_A_s100_sim0",
+  "line": "L2",
+  "model": "best_cs100",
+  "gen": "A",
+  "stability": 100,
+  "similarity": 0,
+  "clone_strength": 100,
+  "path": "../audio/clone_strength/L2_A_s100_sim0_cs100.mp3"
+ },
+ {
+  "name": "best_cs100_L2_A_s100_sim100",
+  "line": "L2",
+  "model": "best_cs100",
+  "gen": "A",
+  "stability": 100,
+  "similarity": 100,
+  "clone_strength": 100,
+  "path": "../audio/clone_strength/L2_A_s100_sim100_cs100.mp3"
+ },
+ {
+  "name": "best_cs100_L3_A_s51_sim50",
+  "line": "L3",
+  "model": "best_cs100",
+  "gen": "A",
+  "stability": 51,
+  "similarity": 50,
+  "clone_strength": 100,
+  "path": "../audio/clone_strength/L3_A_s51_sim50_cs100.mp3"
+ }
+]
